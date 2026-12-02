@@ -1,0 +1,48 @@
+{"id": "t01", "lang": "en", "label": "billing", "text": "I was charged twice for order 50213. Two identical lines on my card statement, same amount, same day."}
+{"id": "t02", "lang": "en", "label": "delivery", "text": "Tracking has said 'out for delivery' for three days. Where is my sofa?"}
+{"id": "t03", "lang": "en", "label": "returns", "text": "The lamp works but the shade is a different colour from the photo. How do I send it back?"}
+{"id": "t04", "lang": "en", "label": "account", "text": "I can't log in. The reset email never arrives, checked spam too."}
+{"id": "t05", "lang": "en", "label": "billing", "text": "Can I get a VAT invoice with my company name for last month's order?"}
+{"id": "t06", "lang": "en", "label": "delivery", "text": "Please change the delivery address on my order, it hasn't shipped yet. New address is in the same city."}
+{"id": "t07", "lang": "en", "label": "returns", "text": "I'd like to exchange the oak chairs for the walnut version. Same price."}
+{"id": "t08", "lang": "en", "label": "account", "text": "Delete my account and everything you hold about me."}
+{"id": "t09", "lang": "en", "label": "billing", "text": "The price dropped two days after I bought the desk. Do you refund the difference?"}
+{"id": "t10", "lang": "en", "label": "delivery", "text": "The box arrived crushed and one table leg is snapped. I refused nothing, the driver just left it."}
+{"id": "t11", "lang": "en", "label": "returns", "text": "Return label please. The rug is too big for the room, it's unused and still rolled."}
+{"id": "t12", "lang": "en", "label": "account", "text": "How do I stop the marketing emails? I unsubscribed but they keep coming."}
+{"id": "t13", "lang": "en", "label": "billing", "text": "My card was declined at checkout but the bank says there's no block. Can I pay by bank transfer instead?"}
+{"id": "t14", "lang": "en", "label": "delivery", "text": "Courier came while I was at work and took the parcel back. How do I rebook?"}
+{"id": "t15", "lang": "en", "label": "returns", "text": "I sent the mirror back two weeks ago, your warehouse signed for it, still no refund."}
+{"id": "t16", "lang": "en", "label": "account", "text": "I want to change the email address on my account to my work one."}
+{"id": "t17", "lang": "en", "label": "billing", "text": "You charged shipping on an order over the free-shipping threshold. Please fix."}
+{"id": "t18", "lang": "en", "label": "delivery", "text": "Only two of the three boxes for the wardrobe arrived. The third isn't on the tracking at all."}
+{"id": "t19", "lang": "en", "label": "returns", "text": "Is the 30-day return window from the order date or the delivery date? Mine came late."}
+{"id": "t20", "lang": "en", "label": "account", "text": "Somebody placed an order from my account that I didn't make. I've changed my password, what else?"}
+{"id": "t21", "lang": "en", "label": "billing", "text": "Promo code SPRING15 was accepted but the discount isn't on the receipt."}
+{"id": "t22", "lang": "en", "label": "delivery", "text": "Can you deliver on a Saturday? I'm not home weekdays."}
+{"id": "t23", "lang": "en", "label": "returns", "text": "Bought a duvet as a gift, they already have one. Can they return it without the receipt?"}
+{"id": "t24", "lang": "en", "label": "account", "text": "My saved addresses disappeared after the app update."}
+{"id": "t25", "lang": "en", "label": "delivery", "text": "The parcel never came and the tracking says delivered. I want my money back.", "hard": true}
+{"id": "t26", "lang": "en", "label": "returns", "text": "The drawer runner broke after a week. Refund or replacement, I don't mind which.", "hard": true}
+{"id": "t27", "lang": "en", "label": "billing", "text": "I returned one cushion from a set of four, but the refund was for the whole set's shipping only.", "hard": true}
+{"id": "t28", "lang": "en", "label": "account", "text": "My order history shows orders from before I opened the account. Is this someone else's?", "hard": true}
+{"id": "t29", "lang": "en", "label": "delivery", "text": "I paid for express delivery and it took a week. Refund the express fee.", "hard": true}
+{"id": "t30", "lang": "en", "label": "returns", "text": "Can I return the sample swatches? They charged me for them.", "hard": true}
+{"id": "t31", "lang": "en", "label": "billing", "text": "Klarna says I owe the last instalment but I cancelled that order before it shipped.", "hard": true}
+{"id": "t32", "lang": "en", "label": "account", "text": "Two-factor codes go to my old phone number. I need to update it but can't get in without a code.", "hard": true}
+{"id": "t33", "lang": "zh", "label": "billing", "text": "上周的订单开票抬头写错了，能重新开一张公司抬头的发票吗？"}
+{"id": "t34", "lang": "zh", "label": "delivery", "text": "物流显示已经到了我们城市三天了，一直没有派送，能帮忙催一下吗？"}
+{"id": "t35", "lang": "zh", "label": "returns", "text": "床垫睡了一周觉得太硬，还在试睡期内，想退货。"}
+{"id": "t36", "lang": "zh", "label": "account", "text": "手机号换了，收不到验证码，账号登不进去。"}
+{"id": "t37", "lang": "zh", "label": "billing", "text": "同一笔订单扣了两次款，银行流水上有两条。"}
+{"id": "t38", "lang": "zh", "label": "delivery", "text": "快递员说地址找不到，把包裹退回去了，但地址明明是对的。", "hard": true}
+{"id": "t39", "lang": "zh", "label": "returns", "text": "收到的书架少了两颗螺丝，装不上，要么补发要么退。", "hard": true}
+{"id": "t40", "lang": "zh", "label": "account", "text": "我想注销账号，但还有一张没用完的礼品卡，余额怎么办？", "hard": true}
+{"id": "t41", "lang": "ja", "label": "billing", "text": "領収書の宛名を会社名に変更して再発行してもらえますか。"}
+{"id": "t42", "lang": "ja", "label": "delivery", "text": "配達日時を来週の土曜日午前に変更したいです。まだ発送前です。"}
+{"id": "t43", "lang": "ja", "label": "returns", "text": "届いたカーテンの丈が短かったので、長いサイズに交換したいです。"}
+{"id": "t44", "lang": "ja", "label": "account", "text": "メルマガの配信を止めたいのですが、設定画面が見つかりません。"}
+{"id": "t45", "lang": "ja", "label": "billing", "text": "クーポンを使ったのに割引が適用されていません。差額を返金してください。"}
+{"id": "t46", "lang": "ja", "label": "delivery", "text": "荷物が届いたら箱が濡れていて、中のクッションにシミがあります。", "hard": true}
+{"id": "t47", "lang": "ja", "label": "returns", "text": "返品したテーブルの返金がまだです。倉庫には到着済みと表示されています。", "hard": true}
+{"id": "t48", "lang": "ja", "label": "account", "text": "注文していない商品の発送通知メールが届きました。アカウントが乗っ取られていませんか。", "hard": true}

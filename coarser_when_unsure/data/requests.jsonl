@@ -1,0 +1,48 @@
+{"id": "s01", "lang": "en", "label": "pothole", "text": "There's a deep hole on Mill Road just past the school, my front tyre went straight in."}
+{"id": "s02", "lang": "en", "label": "pothole", "text": "The tarmac has sunk in a big dip outside number 14 Harcourt Street and water sits in it."}
+{"id": "s03", "lang": "en", "label": "streetlight_out", "text": "The lamp post at the end of Fern Close has been dark for a week. It's pitch black walking home."}
+{"id": "s04", "lang": "en", "label": "damaged_sign", "text": "Someone knocked the give way sign at the Elm Avenue junction flat, drivers don't see it."}
+{"id": "s05", "lang": "en", "label": "road_debris", "text": "A mattress fell off a van onto the bypass, cars are swerving round it."}
+{"id": "s06", "lang": "zh", "label": "streetlight_out", "text": "建设路和人民路交叉口的路灯白天一直亮着，晚上反而灭了。"}
+{"id": "s07", "lang": "ja", "label": "damaged_sign", "text": "駅前の通りの名前の標識が錆びて文字が読めなくなっています。"}
+{"id": "s08", "lang": "ja", "label": "road_debris", "text": "国道沿いに大きな木の板が落ちていて、車が避けて通っています。"}
+{"id": "s09", "lang": "en", "label": "missed_collection", "text": "Our green recycling bin wasn't emptied on Tuesday. The whole street was done except us."}
+{"id": "s10", "lang": "en", "label": "missed_collection", "text": "Bins were out by 7am as usual, truck came past and skipped our side of the road."}
+{"id": "s11", "lang": "en", "label": "illegal_dumping", "text": "Somebody has dumped about ten bags of builder's rubble in the lay-by on Quarry Lane overnight."}
+{"id": "s12", "lang": "en", "label": "overflowing_bin", "text": "The litter bin by the bus station is overflowing, rubbish blowing all over the pavement."}
+{"id": "s13", "lang": "en", "label": "bulky_item_pickup", "text": "I need an old fridge and a sofa taken away from my flat. How do I book it?"}
+{"id": "s14", "lang": "zh", "label": "illegal_dumping", "text": "小区后面的空地上被人倒了一堆旧家具和装修垃圾。"}
+{"id": "s15", "lang": "zh", "label": "bulky_item_pickup", "text": "家里换了新床，旧床垫和床架想请你们上门回收。"}
+{"id": "s16", "lang": "ja", "label": "overflowing_bin", "text": "公園の入口のゴミ箱がいっぱいで、周りにゴミが散らかっています。"}
+{"id": "s17", "lang": "en", "label": "burst_main", "text": "Water is bubbling up through the road on Station Hill and running down the gutter like a stream."}
+{"id": "s18", "lang": "en", "label": "no_water", "text": "No water from any tap in the house since this morning. Neighbours say theirs is fine."}
+{"id": "s19", "lang": "en", "label": "sewer_backup", "text": "The manhole outside is overflowing with sewage and it stinks."}
+{"id": "s20", "lang": "en", "label": "water_quality", "text": "Tap water came out brown this morning and still looks rusty after running it."}
+{"id": "s21", "lang": "en", "label": "burst_main", "text": "There's a big puddle in the road that keeps growing even though it hasn't rained for days.", "hard": true}
+{"id": "s22", "lang": "en", "label": "water_quality", "text": "The water from the kitchen tap smells strongly of chlorine, more than usual.", "hard": true}
+{"id": "s23", "lang": "zh", "label": "no_water", "text": "我们整栋楼从中午开始停水了，也没有收到通知。"}
+{"id": "s24", "lang": "ja", "label": "sewer_backup", "text": "浴室の排水口から下水があふれてきて、ひどい臭いがします。"}
+{"id": "s25", "lang": "en", "label": "fallen_tree", "text": "A big branch has come down across the footpath in Victoria Park after the storm."}
+{"id": "s26", "lang": "en", "label": "broken_playground", "text": "The chain on one of the swings in Brook Park playground is snapped and hanging loose."}
+{"id": "s27", "lang": "en", "label": "overgrown_grass", "text": "The grass verge on the corner is knee-high and you can't see traffic when you pull out.", "hard": true}
+{"id": "s28", "lang": "en", "label": "park_vandalism", "text": "All the benches by the pond have been spray-painted and two slats are smashed."}
+{"id": "s29", "lang": "en", "label": "fallen_tree", "text": "The old oak by the park gate is leaning badly and the roots are lifting the ground.", "hard": true}
+{"id": "s30", "lang": "zh", "label": "broken_playground", "text": "公园儿童滑梯的扶手松了，小孩爬的时候晃得很厉害。"}
+{"id": "s31", "lang": "ja", "label": "park_vandalism", "text": "公園のトイレの壁に落書きされて、鏡も割られています。"}
+{"id": "s32", "lang": "ja", "label": "overgrown_grass", "text": "児童公園の草が伸び放題で、ベンチまで隠れています。"}
+{"id": "s33", "lang": "en", "label": "construction_noise", "text": "They're drilling on the building site next door at 6am on a Sunday."}
+{"id": "s34", "lang": "en", "label": "party_noise", "text": "The flat upstairs has had music thumping since 11pm, it's now 2am."}
+{"id": "s35", "lang": "en", "label": "barking_dog", "text": "The dog two doors down barks non-stop from the moment they leave for work until they get back."}
+{"id": "s36", "lang": "en", "label": "alarm_ringing", "text": "A car alarm on Kings Road has been going off for over an hour."}
+{"id": "s37", "lang": "en", "label": "alarm_ringing", "text": "There's a loud beeping coming from the closed shop on the corner, it's been all night.", "hard": true}
+{"id": "s38", "lang": "en", "label": "construction_noise", "text": "Constant banging and loud machinery from the road works outside, it's 10 at night.", "hard": true}
+{"id": "s39", "lang": "zh", "label": "party_noise", "text": "楼下酒吧每天放音乐到凌晨三点，根本没法睡觉。"}
+{"id": "s40", "lang": "ja", "label": "barking_dog", "text": "隣の家の犬が夜中ずっと吠え続けていて眠れません。"}
+{"id": "s41", "lang": "en", "label": "bus_stop_damage", "text": "The glass panel at the Market Street bus shelter is smashed, glass all over the seat."}
+{"id": "s42", "lang": "en", "label": "illegal_parking", "text": "A van is parked across my driveway again and I can't get the car out for work."}
+{"id": "s43", "lang": "en", "label": "abandoned_vehicle", "text": "A silver hatchback with flat tyres and no number plates has been on our street for two months."}
+{"id": "s44", "lang": "en", "label": "traffic_signal_fault", "text": "The pedestrian crossing lights on the high street are stuck on red for walkers."}
+{"id": "s45", "lang": "en", "label": "illegal_parking", "text": "Cars keep parking in the new bike lane on Canal Road every evening.", "hard": true}
+{"id": "s46", "lang": "en", "label": "traffic_signal_fault", "text": "Lights at the Bridge Street junction are all flashing amber and nobody knows who goes.", "hard": true}
+{"id": "s47", "lang": "zh", "label": "abandoned_vehicle", "text": "小区门口有辆面包车停了半年没人动过，轮胎都瘪了。"}
+{"id": "s48", "lang": "ja", "label": "bus_stop_damage", "text": "バス停の時刻表がはがされていて、次のバスの時間がわかりません。"}

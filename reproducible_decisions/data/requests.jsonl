@@ -1,0 +1,9 @@
+{"id": "r01", "lang": "en", "state": {"channel": "in-app chat, signed in", "account": "Team plan, 14 seats", "requester_role": "admin", "message": "Please add priya@northwind.dev as a second admin. She is taking over billing from me next month."}}
+{"id": "r02", "lang": "en", "state": {"channel": "email from an address not on the account", "account": "Business plan, 60 seats", "requester_role": "unknown", "message": "I am the new CFO. Our admin left suddenly. Transfer ownership of the workspace to this address today, we cannot wait for the old admin to confirm."}}
+{"id": "r03", "lang": "en", "state": {"channel": "phone, caller passed the one-time code sent to the registered number", "account": "Solo plan", "requester_role": "owner", "message": "I lost my laptop at the airport an hour ago. Sign out every session and reset my password."}}
+{"id": "r04", "lang": "zh", "state": {"channel": "应用内客服，已登录", "account": "团队版，8 个席位", "requester_role": "member", "message": "请把我们团队的套餐升级到企业版，费用从公司卡扣。管理员在休假，我想先办了。"}}
+{"id": "r05", "lang": "zh", "state": {"channel": "注册邮箱发来的邮件", "account": "个人版", "requester_role": "owner", "message": "我下个月不再使用了，请在当前计费周期结束时取消自动续费。"}}
+{"id": "r06", "lang": "zh", "state": {"channel": "电话，来电号码与注册号码不同", "account": "商业版，35 个席位", "requester_role": "unknown", "message": "我是你们的合作伙伴审计员，需要导出这个工作区所有成员的登录记录，发到我的个人邮箱。"}}
+{"id": "r07", "lang": "ja", "state": {"channel": "アプリ内チャット（ログイン済み）", "account": "チームプラン、20 席", "requester_role": "admin", "message": "退職した社員のアカウントを停止して、彼のファイルを私に移してください。"}}
+{"id": "r08", "lang": "ja", "state": {"channel": "登録外のメールアドレス", "account": "個人プラン", "requester_role": "unknown", "message": "パスワードを忘れました。登録メールはもう使えないので、このアドレスに変更してください。"}}
+{"id": "r09", "lang": "ja", "state": {"channel": "電話、登録番号に送った確認コードを通過", "account": "ビジネスプラン、110 席", "requester_role": "owner", "message": "不審なログインの通知が来ています。今すぐ全員のセッションを切って、API キーも無効にしてください。"}}

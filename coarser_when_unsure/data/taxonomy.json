@@ -1,0 +1,38 @@
+{
+  "streets": {
+    "pothole": "A hole or sunken patch in the road surface",
+    "streetlight_out": "A street light that is off, flickering or on during the day",
+    "damaged_sign": "A road or street-name sign that is bent, missing or unreadable",
+    "road_debris": "Something lying on the road that blocks or endangers traffic"
+  },
+  "sanitation": {
+    "missed_collection": "Household rubbish or recycling that was not collected on the scheduled day",
+    "illegal_dumping": "Waste left on public land or a street by someone who should not have left it",
+    "overflowing_bin": "A public litter bin that is full or overflowing",
+    "bulky_item_pickup": "A request to collect furniture, appliances or other large items from a home"
+  },
+  "water": {
+    "burst_main": "Water gushing or pooling from a broken pipe under the street",
+    "no_water": "No water at all from the taps of a home or building",
+    "sewer_backup": "Sewage coming up through drains, toilets or manholes, or a strong sewer smell",
+    "water_quality": "Tap water that is discoloured, cloudy or tastes or smells wrong"
+  },
+  "parks": {
+    "fallen_tree": "A tree or large branch that has fallen or is about to fall",
+    "broken_playground": "Playground equipment that is broken or unsafe",
+    "overgrown_grass": "Grass or hedges in a public space that have not been cut",
+    "park_vandalism": "Graffiti, smashed benches or other deliberate damage in a park"
+  },
+  "noise": {
+    "construction_noise": "Building or road works making noise outside permitted hours",
+    "party_noise": "Loud music or a party at a home or venue",
+    "barking_dog": "A dog that barks for long periods",
+    "alarm_ringing": "A car or building alarm that keeps ringing"
+  },
+  "transport": {
+    "bus_stop_damage": "A bus shelter or stop that is damaged, dirty or missing its timetable",
+    "illegal_parking": "A vehicle parked where it blocks a driveway, pavement, bike lane or crossing",
+    "abandoned_vehicle": "A vehicle that has not moved for weeks and looks abandoned",
+    "traffic_signal_fault": "Traffic lights or pedestrian signals that are off, stuck or out of sync"
+  }
+}
